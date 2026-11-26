@@ -45,5 +45,5 @@ https://malikhw.me/slop-replacer
 ## Credits
 
 - **MalikHw47** — dev
-- ~~SOME ai — regex patterns~~ *(Edit: nvm, I rewrote it. Now NO ai was used)*
 - That's it
+**NO AI was used in the development of this shitpost**
