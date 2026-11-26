@@ -39,7 +39,7 @@ https://malikhw.me/slop-replacer
 ## How to install this?
 
 1. Install a userscript manager ([Tampermonkey](https://www.tampermonkey.net/) is good)
-2. Load the contents of [`tampermonkey.js`](https://raw.githubusercontent.com/MalikHw/slop-replacer/refs/heads/main/tampermonkey.js)
+2. Open this [GreasyFork page](http://greasyfork.org/en/scripts/607502-slop-replacer) and install it.
 3. That's it!
 
 ## Credits
